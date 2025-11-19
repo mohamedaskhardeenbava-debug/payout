@@ -1,0 +1,74 @@
+.about-section {
+  padding: 100px 120px;
+}
+
+.about-wrapper {
+  border-radius: 38px;
+  max-width: 1500px;
+  margin: auto;
+  padding: 20px;
+  background-color: white;
+}
+
+.about-tags {
+  display: flex;
+  gap: -2px !important;
+  margin-bottom: 10px;
+}
+
+.tag-default {
+  padding: 10px 26px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #333;
+  border-radius: 10px 0 10px 10px;
+}
+
+.tag-active {
+  background: #98ff00;
+  padding: 10px 26px;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #000;
+  margin-right: 0 !important;
+}
+
+.about-title {
+  font-size: 40px;
+  letter-spacing: -3px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #0b1d26;
+  max-width: 1200px;
+  margin-bottom: 20px;
+}
+
+.about-subtext {
+  font-size: 18px;
+  color: #495965;
+  line-height: 1.6;
+  max-width: 880px;
+  margin-bottom: 100px;
+  margin-bottom: 20px;
+}
+
+.stats-box {
+  padding: 30px 50px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.stat-value {
+  font-size: 36px;
+  font-weight: 500;
+  color: #0b1d26;
+}
+
+.stat-label {
+  margin-top: 8px;
+  font-size: 16px;
+  color: #495965;
+}

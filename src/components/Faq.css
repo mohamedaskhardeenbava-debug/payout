@@ -1,0 +1,131 @@
+.faq-section {
+  width: fit-content;
+  padding: 80px 120px;
+  display: flex;
+  overflow: hidden;
+  justify-content: center;
+}
+
+.faq-container {
+  padding: 40px;
+  border-radius: 40px;
+  background-color: white;
+}
+
+.faq-header .tag {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 10px;
+  margin-right: 6px;
+  font-size: 14px;
+}
+
+.tag {
+  background-color: #EFEDED;
+  border-radius: 8px;
+  margin-left: 25px;
+  margin-top: 30px;
+}
+
+.tag.green {
+  background: #9AF900;
+  margin-left: -18px;
+  border-radius: 8px;
+}
+
+.faq-header h2 {
+  font-size: 40px;
+  font-weight: 700;
+  margin: 20px 0 10px 25px;
+}
+
+.faq-header p {
+  color: #595959;
+  margin-left: 25px;
+  margin-bottom: 100px;
+  font-size: 16px;
+}
+
+
+.faq-block {
+  padding: 0;
+  background-color: #EFEDED;
+  margin-bottom: 16px;    
+  border-radius: 14px;  
+  overflow: hidden;
+  transition: background 0.25s ease;
+}
+
+
+.faq-question {
+  width: 100%;
+  border: none;
+  font-weight: 600;
+  color: #222222;
+  padding: 28px;
+  font-size: 20px;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.arrow {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: #9AF900;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 350ms cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.arrow::after {
+  content: "↓";
+  font-size: 25px;
+}
+
+.arrow.open {
+  transform: rotate(180deg);
+}
+
+.arrow.open::after {
+  content: "↑";
+}
+
+.faq-answer-wrapper {
+  display: grid;
+  grid-template-rows: 0fr;
+  background-color: #F0F0F0;
+  overflow: hidden;
+  height: 0;
+
+  transition:
+    grid-template-rows 550ms cubic-bezier(0.19, 1, 0.22, 1),
+    padding 450ms ease;
+}
+
+.faq-answer-wrapper.open {
+  grid-template-rows: 1fr;
+  padding-top: 12px;
+  height: fit-content;
+}
+
+.faq-answer {
+  overflow: hidden;
+  color: #474747 !important;
+  padding: 0 30px;
+  opacity: 0;
+  transform: translateY(-12px);
+
+  transition:
+    opacity 550ms ease,
+    transform 550ms cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.faq-answer-wrapper.open .faq-answer {
+  opacity: 1;
+  transform: translateY(0);
+}

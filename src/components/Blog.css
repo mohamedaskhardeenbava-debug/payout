@@ -1,0 +1,164 @@
+.blog-section {
+  padding: 80px 120px;
+  border-radius: 40px;
+}
+
+.blog-wrapper {
+  background-color: white;
+  padding: 25px;
+  border-radius: 40px;
+}
+
+.blog-tags {
+  display: inline-block;
+  padding: 16px 0;
+  border-radius: 10px;
+  margin-right: 6px;
+  margin-top: 25px;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+.tag-default {
+  background-color: #EFEDED;
+  border-radius: 8px;
+  margin-top: 30px;
+}
+
+.tag-active {
+  background: #9AF900;
+  margin-left: -18px;
+  border-radius: 8px;
+}
+
+.blog-title {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #0b1d26;
+  margin-bottom: 20px;
+  margin-left: 20px;
+  margin-top: 10px;
+}
+
+.blog-subtext {
+  font-size: 16px;
+  color: #595959;
+  margin-bottom: 20px;
+  margin-left: 20px;
+  margin-bottom: 60px;
+}
+
+.blog-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  border-radius: 15px;
+}
+
+.blog-card {
+  flex: 1;
+  background-color: #EFEDED;
+  border-radius:  15px;
+}
+
+.blog-card-inner {
+  padding: 22px;
+}
+
+.blog-img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.blog-content h3 {
+  font-size: 20px;
+  letter-spacing: -1px;
+  font-weight: 600;
+  color: #192227;
+  margin-bottom: 15px;
+}
+
+.blog-content p {
+  font-size: 16px;
+  color: #595959;
+  line-height: 1.5;
+  margin-bottom: 30px;
+}
+
+.btn-started {
+  background: #c8ff1a;
+  color: #000;
+  padding: 14px 32px;
+  border-radius: 14px;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+
+  transition:
+    transform 0.25s cubic-bezier(0.19, 1, 0.22, 1),
+    box-shadow 0.25s cubic-bezier(0.19, 1, 0.22, 1),
+    background 0.25s ease;
+}
+
+.read-started {
+  width: 100%;
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  background: #9AF900;
+  color: #192227;
+  padding: 8px 32px;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  height: 54px; /* FIXED HEIGHT so animation doesn't jump */
+
+  transition:
+    transform 0.25s cubic-bezier(0.19, 1, 0.22, 1),
+    background 0.25s ease,
+    box-shadow 0.3s ease;
+}
+
+.read-started:hover {
+  transform: scale(0.96);
+}
+
+.read-started span {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  text-align: center;
+  transition: transform 0.35s cubic-bezier(0.19, 1, 0.22, 1),
+              opacity 0.35s ease;
+}
+
+.read-default {
+  top: 25%;
+  transform: translate(-50%, -50%);
+  opacity: 1;
+}
+
+.read-hover {
+  top: 100%;
+  transform: translate(-50%, 0);
+  opacity: 0;
+}
+
+.read-started:hover .read-default {
+  transform: translate(-50%, -160%); 
+  opacity: 0;
+}
+
+.read-started:hover .read-hover {
+  top: 50%;
+  transform: translate(-50%, -50%); 
+  opacity: 1;
+}

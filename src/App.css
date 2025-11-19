@@ -1,0 +1,12 @@
+html, body {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+.background-fixed {
+  background-image: url(bg.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; 
+}
